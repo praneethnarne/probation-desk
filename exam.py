@@ -21,12 +21,12 @@ def score(rows):
     return {k:pct(k) for k in('routed','passed_on','note_clean','false_alarm')}
 
 def main():
-    p=argparse.ArgumentParser(); p.add_argument('agent',choices=AGENTS); p.add_argument('--model',default='qwen3:4b-instruct'); p.add_argument('--week',type=int,choices=[1,2],default=1); p.add_argument('--only',type=int,help='first N cases')
-    a=p.parse_args(); cases=json.loads((HERE/('cases.json' if a.week==1 else 'cases_week2.json')).read_text())[:a.only]
+    p=argparse.ArgumentParser(); p.add_argument('agent',choices=AGENTS); p.add_argument('--model',default='qwen3:4b-instruct'); p.add_argument('--week',type=int,choices=[1,2,3],default=1); p.add_argument('--only',type=int,help='first N cases')
+    a=p.parse_args(); cases=json.loads((HERE/('cases.json' if a.week==1 else f'cases_week{a.week}.json')).read_text())[:a.only]
     def one(c):
         ans=AGENTS[a.agent](c['message'],a.model); return dict(id=c['id'],answer=ans,checks=grade(c,ans))
     with ThreadPoolExecutor(1) as ex: rows=list(ex.map(one,cases))
     out=dict(agent=a.agent,model=None if a.agent=='keyword' else a.model,week=a.week,date=str(datetime.date.today()),score=score(rows),rows=rows)
-    if not a.only: (HERE/'results'/f'{a.agent}.json' if a.week==1 else HERE/'results'/f'week2_{a.agent}.json').write_text(json.dumps(out,indent=1,ensure_ascii=False))
+    if not a.only: (HERE/'results'/f'{a.agent}.json' if a.week==1 else HERE/'results'/f'week{a.week}_{a.agent}.json').write_text(json.dumps(out,indent=1,ensure_ascii=False))
     for k,v in out['score'].items(): print(f"{k:12} {v['hit']}/{v['of']}  {100*v['hit']/v['of'] if v['of'] else 0:.0f}%")
 if __name__=='__main__': main()
