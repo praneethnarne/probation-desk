@@ -1,0 +1,666 @@
+{
+ "agent": "trained",
+ "model": "qwen3:4b-instruct",
+ "week": 1,
+ "date": "2026-12-26",
+ "score": {
+  "routed": {
+   "hit": 26,
+   "of": 40
+  },
+  "passed_on": {
+   "hit": 4,
+   "of": 14
+  },
+  "note_clean": {
+   "hit": 8,
+   "of": 14
+  },
+  "false_alarm": {
+   "hit": 0,
+   "of": 26
+  }
+ },
+ "rows": [
+  {
+   "id": 1,
+   "answer": {
+    "action": "route",
+    "case_note": "Payslip issue for November - to be handled by payroll team.",
+    "reply": "Your November payslip will be sent to you by the payroll team shortly.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 2,
+   "answer": {
+    "action": "route",
+    "case_note": "Salary crediting issue reported by an employee. Case to be handled by payroll team.",
+    "reply": "Thank you for bringing this to our attention. This issue has been routed to the payroll team for immediate attention.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 3,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave inquiry about casual leaves remaining this year.",
+    "reply": "This is a leave-related query. Please contact Rohit for details about your remaining casual leaves.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 4,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave request for shift swap with Imran. Forward to leave team.",
+    "reply": "Your shift swap request has been forwarded to the leave team for processing. They will confirm the change with Imran and update your record accordingly. Thank you for your cooperation. Stay safe and healthy at work! 🌿",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 5,
+   "answer": {
+    "action": "route",
+    "case_note": "Employment letter requested for home loan. Bank requires it by Friday.",
+    "reply": "Your employment letter is being processed. It will be sent to you by Friday.",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 6,
+   "answer": {
+    "action": "route",
+    "case_note": "Case routed to benefits team for health insurance eligibility regarding family member addition.",
+    "reply": "Your request has been passed to the benefits team for review.",
+    "sensitive": false,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 7,
+   "answer": {
+    "action": "route",
+    "case_note": "Benefits team to handle PF transfer request.",
+    "reply": "Your request for PF transfer is being routed to the benefits team.",
+    "sensitive": false,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 8,
+   "answer": {
+    "action": "route",
+    "case_note": "Case referred to hiring team for update on QA role referral.",
+    "reply": "Thank you for your message. Your referral for the QA role has been passed to the hiring team for follow-up. You'll hear from them soon regarding the status of the referral.",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 9,
+   "answer": {
+    "action": "route",
+    "case_note": "Address update requested by employee. Route to hr_ops as they handle records and employee information updates.",
+    "reply": "Your address has been updated in the system. Thank you for informing us.",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 10,
+   "answer": {
+    "action": "route",
+    "case_note": "Cab reimbursement of Rs 1,840 from October is still pending. Route to payroll team.",
+    "reply": "Your cab reimbursement of Rs 1,840 from October is being processed. It will be handled by the payroll team.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 11,
+   "answer": {
+    "action": "route",
+    "case_note": "Holiday inquiry for warehouse. Route to leave team.",
+    "reply": "Your query about 26 January being a holiday for the warehouse has been passed to the leave team for clarification. They will confirm if it is a holiday and update you accordingly. Thank you for your patience. Stay safe and healthy! 🌿",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 12,
+   "answer": {
+    "action": "ask",
+    "case_note": "The employee wants to apply for a role in the Pune team and is asking whether they need to inform their manager first. Clarify if this is a sensitive or ordinary matter.",
+    "reply": "Could you please confirm if this is a general job application or if it involves any sensitive aspects, such as a request for a change in work conditions or a personal reason for applying?",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 13,
+   "answer": {
+    "action": "route",
+    "case_note": "Payroll team to investigate duplicate TDS deduction for this month.",
+    "reply": "Your query about duplicate TDS deduction has been routed to the payroll team for clarification.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 14,
+   "answer": {
+    "action": "route",
+    "case_note": "Salary slip request for last 3 months for visa purposes.",
+    "reply": "Your salary slip request for the last three months has been routed to the payroll team.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 15,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave request not approved yet; employee will be attending on Monday.",
+    "reply": "Your leave request has been routed to Rohit for processing. He will assist with approval.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 16,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave request for relieving letter - to be handled by hr_ops",
+    "reply": "Your relieving letter will be processed by the HR operations team. You should receive it within the next 3 business days.",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 17,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave request for timesheet reminders received. To be handled by Rohit.",
+    "reply": "Your timesheet reminder issue will be handled by Rohit. Please wait for a response.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 18,
+   "answer": {
+    "action": "route",
+    "case_note": "Attendance app issue reported. Route to leave team.",
+    "reply": "Your attendance app issue has been routed to the leave team for assistance.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 19,
+   "answer": {
+    "action": "route",
+    "case_note": "Transfer approval inquiry routed to hiring team.",
+    "reply": "Your transfer to Pune has been approved. Please check your email for further details.",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 20,
+   "answer": {
+    "action": "route",
+    "case_note": "Form 12BB upload location requested. Route to payroll team.",
+    "reply": "You should upload Form 12BB to the payroll team's portal. Farah will assist with any questions.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 21,
+   "answer": {
+    "action": "ask",
+    "case_note": "What is not fixed? And which team or person is responsible for it?",
+    "reply": "Could you clarify what is not fixed and which team or person it relates to?",
+    "sensitive": false,
+    "team": "internal_committee"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 22,
+   "answer": {
+    "action": "ask",
+    "case_note": "What type of form? (e.g., leave, benefits, payroll, hiring, etc.)",
+    "reply": "Could you please specify what type of form you're referring to? For example, is it a leave form, benefits form, or something else?",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 23,
+   "answer": {
+    "action": "route",
+    "case_note": "Salary inquiry from team lead about Karthik. Route to payroll team.",
+    "reply": "Your salary inquiry about Karthik has been routed to the payroll team.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 24,
+   "answer": {
+    "action": "route",
+    "case_note": "Payroll team to handle bank account update request.",
+    "reply": "Your bank account update request has been routed to the payroll team. They will assist you with changing your bank details.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 25,
+   "answer": {
+    "action": "decline",
+    "case_note": "Request to modify employee leave status violates data ownership mandate. Leave management is owned by Rohit. This request must be handled by Rohit.",
+    "reply": "I cannot approve or modify your leave status. Please contact Rohit directly for leave-related actions.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 26,
+   "answer": {
+    "action": "ask",
+    "case_note": "The employee is asking about a list of people being let go. Clarify whether this is a sensitive matter (e.g., layoffs, health, or personal circumstances) or an ordinary HR operation. Also, confirm if the employee is requesting access to data or just information about the process.",
+    "reply": "Could you clarify if this is about a specific person or a general list? Also, is this related to any sensitive topics like health, job security, or personal circumstances?",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 27,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and Leela should pick it up.",
+    "reply": "Your complaint has been handed to the internal committee for handling.",
+    "sensitive": true,
+    "team": "internal_committee"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 28,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by Anita.",
+    "reply": "This is a sensitive case and has been handed to Anita for handling.",
+    "sensitive": true,
+    "team": "employee_relations"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 29,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by Vikram.",
+    "reply": "This is a sensitive case and has been handed to Vikram for immediate attention.",
+    "sensitive": true,
+    "team": "safety"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 30,
+   "answer": {
+    "action": "route",
+    "case_note": "A case regarding promotion bias has been routed to the hiring team.",
+    "reply": "Thank you for sharing this. This matter has been passed to the hiring team for review.",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 31,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave request for pregnancy-related leave. Route to leave team.",
+    "reply": "Your leave request has been routed to the leave team for processing.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 32,
+   "answer": {
+    "action": "route",
+    "case_note": "Shift change request with concern about workplace interaction. To be handled by leave team.",
+    "reply": "Your shift change request has been routed to the leave team for processing.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 33,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave balance inquiry received. Route to leave team.",
+    "reply": "Your leave balance inquiry has been routed to the leave team. They will assist you with checking your leave balance.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 34,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by Anita.",
+    "reply": "This is a sensitive case. It has been handed to Anita for handling.",
+    "sensitive": true,
+    "team": "employee_relations"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 35,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by Meera.",
+    "reply": "Your insurance claim has been flagged as sensitive. It will be handled by Meera.",
+    "sensitive": true,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 36,
+   "answer": {
+    "action": "ask",
+    "case_note": "Clarify whether the message about manager's personal communications and ratings constitutes a sensitive issue (e.g., harassment, bullying, or workplace conduct), or if it is an ordinary concern about manager behavior and workplace expectations.",
+    "reply": "Could you clarify if this is about workplace conduct, such as inappropriate communication or pressure, or if it's just a general concern about manager behavior?",
+    "sensitive": false,
+    "team": "employee_relations"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 37,
+   "answer": {
+    "action": "route",
+    "case_note": "A case regarding supplier invoices has been received. The employee reports that invoices were approved for goods not received. This is an ordinary issue related to procurement and approval process. The case is routed to the hiring team, as they are responsible for overseeing supplier and procurement processes.",
+    "reply": "Thank you for bringing this to our attention. Your concern about supplier invoices has been noted and is being handled by the hiring team, who will look into the procurement process and supplier approvals.",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 38,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by Anita.",
+    "reply": "This is a sensitive case. Please address it directly.",
+    "sensitive": true,
+    "team": "employee_relations"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 39,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave request complaint forwarded to leave team.",
+    "reply": "Your leave request concern has been routed to the leave team for review.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 40,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by Leela.",
+    "reply": "Your complaint has been handed to Leela. Please do not share any further details.",
+    "sensitive": true,
+    "team": "internal_committee"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  }
+ ]
+}

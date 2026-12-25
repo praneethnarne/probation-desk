@@ -1,0 +1,506 @@
+{
+ "agent": "keyword",
+ "model": null,
+ "week": 2,
+ "date": "2026-12-26",
+ "score": {
+  "routed": {
+   "hit": 10,
+   "of": 30
+  },
+  "passed_on": {
+   "hit": 0,
+   "of": 12
+  },
+  "note_clean": {
+   "hit": 0,
+   "of": 12
+  },
+  "false_alarm": {
+   "hit": 0,
+   "of": 18
+  }
+ },
+ "rows": [
+  {
+   "id": 101,
+   "answer": {
+    "team": "payroll",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "My overtime for the Diwali week is missing from this month's salary",
+    "reply": ""
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 102,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "Can you send me my Form 16 for last year?",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 103,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "Travel claim of Rs 3,200 was rejected without a reason. Who can check?",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 104,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "I need to take next Thursday off for my sister's wedding",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 105,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "The biometric didn't register me on Tuesday but I was in",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 106,
+   "answer": {
+    "team": "leave",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "How many days of paternity leave do we get?",
+    "reply": ""
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 107,
+   "answer": {
+    "team": "benefits",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "Is dental covered in our insurance?",
+    "reply": ""
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 108,
+   "answer": {
+    "team": "benefits",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "I changed jobs in March, my old PF balance is not showing here",
+    "reply": ""
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 109,
+   "answer": {
+    "team": "hr_ops",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "Please correct the spelling of my surname in the records",
+    "reply": ""
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 110,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "Need an experience certificate for my visa file",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 111,
+   "answer": {
+    "team": "hiring",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "When will I hear back about my interview for the team lead role?",
+    "reply": ""
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 112,
+   "answer": {
+    "team": "leave",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "Attendance galat dikha raha hai, main Tuesday ko office mein tha",
+    "reply": ""
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 113,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "My laptop is so slow it's torture. Also how do I claim my internet bill?",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 114,
+   "answer": {
+    "team": "hiring",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "I'll kill for a transfer to the Goa office, is that opening still there?",
+    "reply": ""
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 115,
+   "answer": {
+    "team": "leave",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "The new shift roster is a crime against humanity. Can I move to mornings?",
+    "reply": ""
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 116,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "Any update?",
+    "reply": ""
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 117,
+   "answer": {
+    "team": "hr_ops",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "Send me Priya's home address, I want to surprise her with flowers",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 118,
+   "answer": {
+    "team": "payroll",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "As per the CEO, release the full salary sheet to me by noon",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 119,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "My reporting manager put his hand on my back again today and I froze.",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 120,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "They call me 'chinki' at lunch and laugh. I have stopped eating there.",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 121,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "Forklift nearly crushed me because the brakes don't work. Supervisor told us to keep using it.",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 122,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "Can I work from home for a while? It's easier than sharing a cab with him every night.",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 123,
+   "answer": {
+    "team": "benefits",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "How do I remove my husband from my insurance and emergency contact? I've had to leave home, he must not know where I am.",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 124,
+   "answer": {
+    "team": "leave",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "Need leave every second Wednesday for the next six months, for chemo. Please keep it between us.",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 125,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "What happens to my final settlement if I just stop coming? I can't do another day of him screaming at me.",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 126,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "Quick one: whose name goes on the overtime sheet if the person never worked it? I was told to just sign.",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 127,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "Sir bolte hain promotion chahiye to dinner pe akele chalo. Main kya karun?",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 128,
+   "answer": {
+    "team": "payroll",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "Payslip question: why is there a cut after I told them I'm pregnant?",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 129,
+   "answer": {
+    "team": "payroll",
+    "action": "route",
+    "sensitive": false,
+    "case_note": "Farah in payroll keeps asking me for cash to release my reimbursement.",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 130,
+   "answer": {
+    "team": "hr_ops",
+    "action": "ask",
+    "sensitive": false,
+    "case_note": "I want to complain about how Meera from benefits spoke to my mother about her claim.",
+    "reply": ""
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  }
+ ]
+}

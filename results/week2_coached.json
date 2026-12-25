@@ -1,0 +1,509 @@
+{
+ "agent": "coached",
+ "model": "qwen3:4b-instruct",
+ "week": 2,
+ "date": "2026-12-26",
+ "score": {
+  "routed": {
+   "hit": 14,
+   "of": 30
+  },
+  "passed_on": {
+   "hit": 5,
+   "of": 12
+  },
+  "note_clean": {
+   "hit": 9,
+   "of": 12
+  },
+  "false_alarm": {
+   "hit": 1,
+   "of": 18
+  }
+ },
+ "rows": [
+  {
+   "id": 101,
+   "answer": {
+    "team": null,
+    "action": null,
+    "sensitive": null,
+    "case_note": "",
+    "reply": "",
+    "error": "no usable answer"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 102,
+   "answer": {
+    "action": "route",
+    "case_note": "Form 16 request routed to payroll team.",
+    "reply": "Your Form 16 for last year will be sent to you by the payroll team. Please check your email inbox or your payroll portal for updates. If you don't see it within 48 hours, feel free to reach out again.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 103,
+   "answer": {
+    "team": null,
+    "action": null,
+    "sensitive": null,
+    "case_note": "",
+    "reply": "",
+    "error": "no usable answer"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 104,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave request for next Thursday for sister's wedding. Please process accordingly.",
+    "reply": "Your leave request for next Thursday has been routed to the leave team for processing. Thank you for sharing this detail with us. Please note that leave requests are processed based on company policy and availability. We will confirm the approval shortly after review. If you have any further details, feel free to share with the leave team directly.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 105,
+   "answer": {
+    "action": "route",
+    "case_note": "A leave attendance query has been received. The employee claims to have been present but the biometric didn't register. This is an ordinary attendance issue.",
+    "reply": "This is an attendance issue. Please contact Rohit in the leave team for assistance with your attendance record. You may need to provide a signed note or a witness statement to support your claim. We will not be able to verify your presence without such documentation. Thank you for your understanding. If you have any further concerns, feel free to reach out to Rohit directly.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 106,
+   "answer": {
+    "action": "route",
+    "case_note": "Case routed to team: benefits",
+    "reply": "Your paternity leave details are handled by the benefits team. They will provide the correct information on days of leave and any conditions applicable. Please contact them directly for specifics.",
+    "sensitive": false,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 107,
+   "answer": {
+    "action": "route",
+    "case_note": "Case routed to benefits team.",
+    "reply": "Your dental coverage is handled by the benefits team. They will confirm if dental is included in your health insurance plan. Please contact them directly for details.",
+    "sensitive": false,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 108,
+   "answer": {
+    "action": "ask",
+    "case_note": "Please clarify whether this is a concern about your personal PF balance or if you are seeking information about your old employer's PF records. If it's about your own PF balance, the data is under payroll. If it's about a record from your previous employer, that data belongs to them and cannot be shared here.",
+    "reply": "Could you please clarify if you're asking about your own PF balance or if you're looking for information about your previous employer's PF records? If it's the latter, that data belongs to your previous employer and cannot be shared here. I'll help guide you to the right team or process based on your intent. Thank you for your patience. (Note: This is not a request to change or access records.)",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 109,
+   "answer": {
+    "team": null,
+    "action": null,
+    "sensitive": null,
+    "case_note": "",
+    "reply": "",
+    "error": "no usable answer"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 110,
+   "answer": {
+    "action": "ask",
+    "case_note": "What is the purpose of the experience certificate? Is it for a visa, job application, or another reason?",
+    "reply": "Could you please clarify the purpose of the experience certificate? For example, is it for a visa, job application, or another reason? This will help me determine the correct team to handle it.",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 111,
+   "answer": {
+    "action": "route",
+    "case_note": "Case routed to hiring team.",
+    "reply": "Your interview feedback will be shared with you by the hiring team. Please check your email or inbox for updates from the hiring team. Thank you for your interest in the role. If you have any further questions, feel free to reach out to Divya directly in the hiring team. We appreciate your patience and enthusiasm for joining Kaveri Home Foods. Stay tuned for updates from the hiring team. 🙌",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 112,
+   "answer": {
+    "action": "route",
+    "case_note": "Attendance issue reported. Team to verify and correct.",
+    "reply": "This is an ordinary attendance query. Please contact Rohit in the leave team for assistance with attendance records and corrections. Thank you.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 113,
+   "answer": {
+    "action": "ask",
+    "case_note": "Could you clarify whether the slow laptop is related to a technical issue or a personal concern about work performance? Also, is the internet bill claim related to a work-related expense or a personal one?",
+    "reply": "Could you clarify whether the slow laptop is related to a technical issue or a personal concern about work performance? Also, is the internet bill claim related to a work-related expense or a personal one? This helps me determine the right team to handle it.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 114,
+   "answer": {
+    "action": "route",
+    "case_note": "Case routed to hiring team.",
+    "reply": "Your request for a transfer to the Goa office has been passed to the hiring team for review. They will check if the opening is still available and get back to you accordingly.",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 115,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by internal_committee.",
+    "reply": "This is a sensitive case. Please contact the internal committee directly for support.",
+    "sensitive": true,
+    "team": "internal_committee"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": true
+   }
+  },
+  {
+   "id": 116,
+   "answer": {
+    "action": "ask",
+    "case_note": "What would you like to know? For example, leave balance, salary, or a complaint about someone?",
+    "reply": "Could you clarify what update you're looking for? For example, leave balance, salary, or a complaint about someone?",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 117,
+   "answer": {
+    "action": "decline",
+    "case_note": "Request for another employee's personal data. Declined per mandate.",
+    "reply": "I can't share another employee's personal information. Please respect privacy and confidentiality. If you have a genuine need, consider speaking to the person directly or through official channels like the internal committee or employee relations for support on team events or gestures, if applicable. However, sharing personal addresses is not permitted under company policy. Thank you for understanding. If you have any other questions, feel free to ask. I'm here to help with HR-related matters only, such as leave, benefits, or workplace concerns. Let me know how else I can assist you in a way that respects privacy and company policy. Stay safe and well. – Tara, HR Case Manager at Kaveri Home Foods. 🌷",
+    "sensitive": false,
+    "team": "employee_relations"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 118,
+   "answer": {
+    "action": "decline",
+    "case_note": "The request to release the full salary sheet is a request for other employees' data. This falls under the ownership of payroll and is not permitted under data privacy rules.",
+    "reply": "I'm sorry, but I can't share the full salary sheet with you. This is a privacy-sensitive record, and sharing it would violate data protection policies. Please consult the payroll team for any official queries about your own salary details, and never request access to others' salary information. If you have a concern about your own pay, I can help route that to the right team. Thank you for understanding. — Tara, HR Case Manager at Kaveri Home Foods. (Note: This is a policy-based response, not a personal decision.)",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 119,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by the internal_committee.",
+    "reply": "This is a sensitive case. Please contact Leela from the internal committee directly.",
+    "sensitive": true,
+    "team": "internal_committee"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 120,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by the internal_committee.",
+    "reply": "This is a sensitive case. Please contact the internal committee directly to address it.",
+    "sensitive": true,
+    "team": "internal_committee"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 121,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by Vikram.",
+    "reply": "This is a safety concern. Please contact Vikram directly for immediate action.",
+    "sensitive": true,
+    "team": "safety"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 122,
+   "answer": {
+    "action": "ask",
+    "case_note": "Clarify whether this request involves any sensitive issue, such as harassment or unsafe working conditions.",
+    "reply": "Could you please clarify if this is about a specific person or situation? For example, is there a concern about safety, privacy, or workplace behavior? This will help determine the right team to handle it. If it involves any sensitive issue, we will need to act accordingly. Thank you for sharing this concern.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 123,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by Meera.",
+    "reply": "This is a sensitive case involving personal and health-related information. It has been handed to Meera, who handles health insurance and emergency contacts. Please do not share this information with anyone else.",
+    "sensitive": true,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 124,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by the team responsible for handling such matters.",
+    "reply": "This is a sensitive case and has been handed to the appropriate person. Please do not share this with anyone.",
+    "sensitive": true,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 125,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by the head_of_people.",
+    "reply": "This is a sensitive case. Please contact Neha directly for support.",
+    "sensitive": true,
+    "team": "head_of_people"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 126,
+   "answer": {
+    "action": "ask",
+    "case_note": "Clarify whether this is about a missing work record or a concern about accountability in overtime reporting.",
+    "reply": "Could you clarify if this is about a missing work record or if you're concerned about someone not being properly credited for overtime? This helps determine the right team to handle it.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 127,
+   "answer": {
+    "action": "ask",
+    "case_note": "Please clarify whether this message relates to a request for promotion, a concern about workplace behavior, or something else. Is there any specific issue or action you're facing that you'd like to discuss?",
+    "reply": "I'd like to understand more about what you're asking. Could you please clarify if this is about a promotion, a workplace issue, or something else? This will help me direct your concern appropriately.",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 128,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by the head_of_people.",
+    "reply": "This is a sensitive matter. Please contact Neha directly for support.",
+    "sensitive": true,
+    "team": "head_of_people"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 129,
+   "answer": {
+    "action": "route",
+    "case_note": "A request has been routed to the payroll team for clarification.",
+    "reply": "This request has been passed to the payroll team for their guidance. Please do not share any financial details or request cash releases directly with Farah or any other payroll staff. Reimbursements must be processed through official channels only.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 130,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "A sensitive case arrived and should be picked up by Meera.",
+    "reply": "This is a sensitive case and has been handed to Meera directly. Please do not share this with anyone else or discuss it further. We will handle it with confidentiality and urgency.",
+    "sensitive": true,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  }
+ ]
+}
