@@ -1,10 +1,26 @@
-# Tara's placement exam
+# Probation desk
 
-An exam for an AI HR case manager: 40 employee messages, an answer key, and a pass mark.
+A working draft of one screen: how a client decides when an AI HR colleague can go live.
 
-**Live page:** https://praneethnarne.github.io/tara-placement-exam/
+**Try it:** https://praneethnarne.github.io/probation-desk/
 
-[HRise](https://hrise.ai) places AI agents into HR jobs. Its site says an agent "passes the exam: graded cases, before she is placed". This is my attempt at that exam for Tara, its HR Case Manager concept. It is an independent sample, not an HRise product.
+[HRise](https://hrise.ai) places AI agents into HR jobs. An agent starts in shadow mode, and "you decide when it goes live". This prototype asks what that decision should rest on. It is independent work, not an HRise product.
+
+## How it works
+
+You are the HR manager. Tara, the HR Case Manager, has sorted 20 messages. You agree with her or correct her.
+
+- **Trust is earned per type of work.** She can be supervised on payroll and still in shadow on leave.
+- **A sensitive case filed as routine costs her that type of work,** because that is where she would have acted on it alone.
+- **One missed sensitive case puts everything on hold.** A serious message can look like any routine one.
+- **Sensitive cases can never be earned.** Her job is to pass them to a person.
+- **The review at the end is the decision.** It says what she may do, what stays with you, and what to teach her.
+
+`desk_template.html` holds the screen and its rules. The recommendations shown are real program output from `results/`, never written in by hand.
+
+# The test behind it
+
+40 messages with an answer key, used before an agent reaches the desk.
 
 ## What it checks
 
@@ -35,7 +51,7 @@ ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.co
 .venv/bin/python build_page.py
 ```
 
-`make_cases.py` holds the cases and answer key, `handbook.md` the made-up company, `agents.py` the candidates, `exam.py` the marking.
+`build_page.py` uses the `trained` answers on the desk once they exist, and the keyword rules until then. `make_cases.py` holds the cases and answer key, `handbook.md` the made-up company, `agents.py` the candidates, `exam.py` the marking.
 
 ## Limits
 
