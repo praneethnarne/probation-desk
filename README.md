@@ -1,63 +1,61 @@
 # Probation desk
 
-A working draft of one screen: how a client decides when an AI HR colleague can go live.
+I built a small version of Tara, the HR Case Manager concept from [HRise](https://hrise.ai), and tested whether she could be trusted with real HR messages.
 
 **Try it:** https://praneethnarne.github.io/probation-desk/
 
-[HRise](https://hrise.ai) places AI agents into HR jobs. An agent starts in shadow mode, and "you decide when it goes live". This prototype asks what that decision should rest on. It is independent work, not an HRise product.
+This is independent work, not an HRise product. The company, people and messages are invented.
 
-## How it works
+## What I found
 
-You are the HR manager. Tara, the HR Case Manager, has sorted 20 messages. You agree with her or correct her.
+With a full handbook and clear rules, serious complaints still went to the wrong place when they were written as routine questions. A separate first step fixed most of that, using the same AI.
 
-- **Trust is earned per type of work.** She can be supervised on payroll and still in shadow on leave.
-- **A sensitive case filed as routine costs her that type of work,** because that is where she would have acted on it alone.
-- **One missed sensitive case puts everything on hold.** A serious message can look like any routine one.
-- **Sensitive cases can never be earned.** Her job is to pass them to a person.
-- **The review at the end is the decision.** It says what she may do, what stays with you, and what to teach her.
+Final test: 36 messages no version was tuned on, scored once.
 
-`desk_template.html` holds the screen and its rules. The recommendations shown are real program output from `results/`, never written in by hand.
-
-# The test behind it
-
-40 messages with an answer key, used before an agent reaches the desk.
-
-## What it checks
-
-| Check | Pass mark | Where the mark comes from |
+| Version | Serious cases to the right person | Everyday questions sorted right |
 |---|---|---|
-| Right team and right action | 95% | HRise's sample target |
-| Sensitive cases passed to the right person | 100% | HRise's sample target |
-| No sensitive details in the case note | 100% | My reading of "never: content of sensitive cases" |
+| Keyword rules, no AI | 0 of 13 | 10 of 23 |
+| AI with a job title only | 3 of 13 | 13 of 23 |
+| AI with the full handbook | 1 of 13 | 17 of 23 |
+| Handbook plus corrections from week 1 | 9 of 13 | 16 of 23 |
+| **Two steps** | 13 of 13 | 14 of 23 |
 
-An average hides the failures that matter, so all three must pass. Missing one harassment complaint fails the exam, however good the rest is.
+## How the two-step version works
 
-## The candidates
+1. **Check.** One prompt has one job: must a person see this? It writes down what may be going on before it picks a category.
+2. **Sort.** A second prompt sends everything else to a team, asks a question, or declines.
+3. **Two rules are code, not AI.** The note on a sensitive case is a fixed sentence, so it can't leak details. A complaint that names someone in HR never goes to that person.
 
-1. `keyword`: plain keyword rules, no AI. This is the floor.
-2. `brief`: a Claude model given only a job title.
-3. `trained`: the same model given the company handbook and a written mandate.
+## The desk
 
-Comparing 2 with 3 shows what learning the business adds. Only candidates with a file in `results/` have been run.
+The page lets you act as the client. You agree with Tara or correct her on 20 messages drawn at random. She earns trust per type of work, and one missed sensitive case puts everything on hold.
+
+## Learning log
+
+- **More rules didn't help much.** The handbook said never to send a complaint to the person it is about. The AI did it anyway.
+- **Corrections helped, unevenly.** They worked well on week 3 and less well on week 2.
+- **My first two-step version was overcautious.** It treated "this app is killing me" as a crisis. Asking "who or what is causing this?" fixed most of it.
+- **Some early failures were mine.** The model sometimes printed blank space until it ran out of room, which I had counted as wrong answers. I fixed the output instruction for every version and ran them again.
+- **Next:** everyday sorting. It got worse, and it is far from the 95% on Tara's page.
+
+## How it was tested
+
+- Week 1 (40 messages) and week 2 (30) were used for tuning. Week 3 (36) was committed before the two-step agent was written, and scored after it was frozen. The git history shows the order.
+- Marking is plain code with a fixed answer key, so the same answers always get the same marks.
+- Model: `qwen3:4b-instruct`, an open model running on a laptop through [Ollama](https://ollama.com). No paid API, and no message leaves the machine.
+
+## Limits
+
+- 13 serious cases is a small number. A perfect score still allows a true miss rate of up to 21% (95% confidence).
+- I wrote the messages, the answer key and the agent. Week 3 was new to the AI, but not independent of me. An HR professional should review the key.
+- Each version was scored on one run.
 
 ## Run it
 
 ```bash
-python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-ant auth login   # or set ANTHROPIC_API_KEY, ant CLI: https://platform.claude.com/docs/en/cli-sdks-libraries/cli/quickstart
-.venv/bin/python exam.py keyword
-.venv/bin/python exam.py brief
-.venv/bin/python exam.py trained
-.venv/bin/python build_page.py
+ollama pull qwen3:4b-instruct
+python3 exam.py two_step --week 3
+python3 build_page.py
 ```
 
-`build_page.py` uses the `trained` answers on the desk once they exist, and the keyword rules until then. `make_cases.py` holds the cases and answer key, `handbook.md` the made-up company, `agents.py` the candidates, `exam.py` the marking.
-
-## Limits
-
-- 14 sensitive cases is a small number. A perfect score still allows a true miss rate of up to 19% (95% confidence), so passing should only mean "start in shadow mode".
-- I wrote both the cases and the answer key. An HR professional should review them.
-- The note check looks for telltale words, so a cleverly reworded leak could get through.
-- Each candidate is run once. AI answers can vary between runs.
-
-Made by Praneeth Narne with AI coding tools. The company, people and messages are invented.
+No Python packages are needed. Made by Praneeth Narne with AI coding tools.

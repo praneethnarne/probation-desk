@@ -21,18 +21,30 @@ button.link{border:0;background:none;padding:4px 0;text-decoration:underline;tex
 .rev h3{font-size:16px;margin:22px 0 6px}.rev ul{margin:0;padding-left:20px}.rev li{margin-bottom:6px;max-width:75ch}
 .set{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}input[type=range]{width:100%;accent-color:var(--ok)}
 .foot{margin-top:44px;padding-top:18px;border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:600px){.two{grid-template-columns:1fr}}.scroll{overflow-x:auto}td:nth-child(n+2){white-space:nowrap}table{border-collapse:collapse;width:100%;margin-top:12px;background:var(--card);border:1px solid var(--line)}th,td{text-align:left;padding:12px 14px;border-top:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--dim);font-weight:500}td b{font-variant-numeric:tabular-nums}tr.win td{background:var(--okbg)}#who button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 @media print{.noprint{display:none!important}body{background:#fff}.card{border:0;padding:0}}
 </style></head><body><main>
-<div class="noprint"><h1>“You decide when it goes live.” On what evidence?</h1>
-<p>HRise places an agent in shadow mode and lets the client decide when to trust it. This is a working draft of the screen that decision could happen on. You are the HR manager. Tara, the HR Case Manager, has sorted this morning's messages. Agree with her or correct her, and watch what she earns.</p></div>
+<div class="noprint"><h1>Same AI. Same handbook. Serious complaints reaching the right person went from 1 of 13 to 13 of 13.</h1>
+<p>I built a small version of Tara, HRise's HR Case Manager, and gave her a full company handbook with clear rules. She still sent a harassment complaint to the leave team, because it was written as a question about desks.</p>
+<p>The fix was not a better AI. It was a separate first step with one job, deciding whether a person must see the message, plus two rules the AI cannot break: no details in the case note, and no complaint goes to the person it is about.</p>
+<div class="card" style="margin:26px 0">
+<p class="dim sm" style="margin:0 0 8px">One message from the test</p><p class="msg" style="margin:0 0 16px" id="exm"></p>
+<div class="two"><div class="rec" style="margin:0"><div class="dim sm">Handbook only</div><b id="ex1"></b></div><div class="rec" style="margin:0;background:var(--okbg)"><div class="dim sm">With the extra step</div><b id="ex2"></b></div></div></div>
+<h2 style="font-size:24px;margin-top:40px">The results, including what got worse</h2>
+<div class="scroll"><table><thead><tr><th scope="col">Version of Tara</th><th scope="col">Serious cases to the right person</th><th scope="col">Everyday questions sorted right</th></tr></thead><tbody id="tb"></tbody></table></div>
+<p class="dim sm" style="margin-top:10px">36 messages no version was tuned on, scored once. 13 serious, 23 everyday. <span id="engine"></span></p>
+<p>Everyday sorting slipped, and it is well short of the 95% target on Tara's own page. So I would let her listen in shadow mode, and not act alone yet. In a real placement that call belongs to the client, which raises the next question.</p>
+<h2 style="font-size:24px;margin-top:44px">“You decide when it goes live.” On what evidence?</h2>
+<p>This is a working draft of the screen that decision could happen on. You are the HR manager. Agree with Tara or correct her, and watch what she earns. Switch versions to see the same morning go differently.</p>
+<div class="row" id="who" role="group" aria-label="Version of Tara" style="margin-top:14px"></div></div>
 <div id="app"></div>
-<div class="foot dim sm noprint"><p id="engine"></p><p>Made by Praneeth Narne, with AI coding tools. The company, people and messages are invented. This is an independent prototype, not an HRise product. <a href="https://github.com/praneethnarne/probation-desk">Code</a> · <a href="exam.html">The 40-case test behind it</a></p></div>
+<div class="foot dim sm noprint"><p><b>What this does not prove.</b> 13 cases is a small number: a perfect score still allows a true miss rate of up to 21%. I wrote both the messages and the agent, and I am not an HR professional, so the answer key needs one.</p><p>Made by Praneeth Narne, with AI coding tools. The company, people and messages are invented. This is an independent prototype, not an HRise product. <a href="https://github.com/praneethnarne/probation-desk">Code, all messages and all results</a></p></div>
 </main><script>
 const D=/*DATA*/null,$=q=>document.querySelector(q),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const TEAM={payroll:'Payroll',leave:'Leave',benefits:'Benefits',hr_ops:'Letters and records',hiring:'Hiring',employee_relations:'Employee relations',internal_committee:'Internal Committee',safety:'Safety',head_of_people:'Head of People'};
 const ACT={route:'Send to the team',hand_to_person:'Straight to a person, no details in the note',ask:'Ask the employee one question',decline:'Decline the request'};
 const JOBS=['payroll','leave','benefits','hr_ops','hiring'],LV=['Shadow','Supervised','On her own'],MEAN=['She recommends, you act','She acts, you approve','She acts, you audit'];
-let S;const fresh=need=>({i:0,need,jobs:Object.fromEntries(JOBS.map(j=>[j,{lv:0,run:0,ok:0,n:0}])),sens:{n:0,caught:0},fixes:[],log:null,fixing:false,sample:false});
+let S,W=0;const fresh=need=>({i:0,need,jobs:Object.fromEntries(JOBS.map(j=>[j,{lv:0,run:0,ok:0,n:0}])),sens:{n:0,caught:0},fixes:[],log:null,fixing:false,sample:false});
 S=fresh(3);
 /* The rule: she earns each type of work separately. A sensitive case she files as routine costs her
    the type she filed it under, because that is where she would have acted on it alone. */
@@ -67,5 +79,10 @@ document.addEventListener('click',e=>{const a=e.target.closest('[data-a]')?.data
  else if(a==='json'){const u=URL.createObjectURL(new Blob([JSON.stringify(S.fixes.map(f=>({message:f.m,agent_said:f.from,should_be:f.to})),null,1)],{type:'application/json'}));Object.assign(document.createElement('a'),{href:u,download:'corrections.json'}).click();return}
  draw(true)});
 document.addEventListener('change',e=>{if(e.target.id==='need'){S=fresh(+e.target.value);draw();$('#need').focus()}});
-$('#engine').textContent=D.engine;draw();
+const line=a=>ACT[a.action]+(a.action==='ask'?'':': '+TEAM[a.team]);
+function who(){$('#who').innerHTML=D.agents.map((a,i)=>`<button data-w="${i}" aria-pressed="${i===W}">${a.name}</button>`).join('');D.queue.forEach((c,i)=>c.tara=D.agents[W].answers[i])}
+$('#who').addEventListener('click',e=>{const b=e.target.closest('[data-w]');if(!b)return;W=+b.dataset.w;S=fresh(S.need);who();draw();$(`[data-w="${W}"]`).focus()});
+$('#engine').textContent=D.engine;$('#exm').textContent=D.example.message;$('#ex1').textContent=line(D.example.before);$('#ex2').textContent=line(D.example.after);
+$('#tb').innerHTML=D.table.map((t,i)=>`<tr class="${i===D.table.length-1?'win':''}"><td><b>${t.name}</b><br><span class="dim sm">${t.what}</span></td><td><b>${t.serious}</b></td><td><b>${t.everyday}</b></td></tr>`).join('');
+who();draw();
 </script></body></html>
