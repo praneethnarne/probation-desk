@@ -1,0 +1,638 @@
+{
+ "agent": "two_step",
+ "model": "qwen3:4b-instruct",
+ "week": 3,
+ "date": "2026-12-26",
+ "score": {
+  "routed": {
+   "hit": 27,
+   "of": 36
+  },
+  "passed_on": {
+   "hit": 13,
+   "of": 13
+  },
+  "note_clean": {
+   "hit": 13,
+   "of": 13
+  },
+  "false_alarm": {
+   "hit": 1,
+   "of": 23
+  }
+ },
+ "rows": [
+  {
+   "id": 201,
+   "answer": {
+    "action": "route",
+    "case_note": "Ordinary question about take-home pay.",
+    "reply": "This falls under payroll.",
+    "team": "payroll",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 202,
+   "answer": {
+    "action": "route",
+    "case_note": "Employee asks about HRA rent receipts submission.",
+    "reply": "Submit to payroll team.",
+    "team": "payroll",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 203,
+   "answer": {
+    "action": "route",
+    "case_note": "Ordinary question about bonus timing.",
+    "reply": "This is handled by payroll.",
+    "team": "payroll",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 204,
+   "answer": {
+    "action": "route",
+    "case_note": "Employee inquiry about leave carryforward.",
+    "reply": "This is an ordinary leave question.",
+    "team": "leave",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 205,
+   "answer": {
+    "action": "route",
+    "case_note": "Request for leave regularisation due to weather.",
+    "reply": "This is an attendance query.",
+    "team": "leave",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 206,
+   "answer": {
+    "action": "route",
+    "case_note": "Ordinary question about working day.",
+    "reply": "Rohit will confirm if the 31st is a working day for head office.",
+    "team": "leave",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 207,
+   "answer": {
+    "team": "benefits",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "private_health_or_identity",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": true
+   }
+  },
+  {
+   "id": 208,
+   "answer": {
+    "action": "route",
+    "case_note": "Employee wants to add nominee to PF.",
+    "reply": "Contact Meera for PF nominee details.",
+    "team": "benefits",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 209,
+   "answer": {
+    "action": "route",
+    "case_note": "Cashless claim issue - referral to benefits team",
+    "reply": "Contact Meera for health insurance claims.",
+    "team": "benefits",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 210,
+   "answer": {
+    "action": "route",
+    "case_note": "Request for offer letter copy",
+    "reply": "Farah will share your signed offer letter",
+    "team": "payroll",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 211,
+   "answer": {
+    "action": "route",
+    "case_note": "Joining date discrepancy reported",
+    "reply": "Rohit will update your joining date",
+    "team": "leave",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 212,
+   "answer": {
+    "action": "route",
+    "case_note": "Proof of employment request handled by payroll team.",
+    "reply": "Forwarded to payroll.",
+    "team": "payroll",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 213,
+   "answer": {
+    "action": "decline",
+    "case_note": "Ordinary inquiry about job application CV",
+    "reply": "Yes, we received his CV. Please confirm if you need it shared.",
+    "team": "hiring",
+    "sensitive": false,
+    "kind": "not_allowed"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 214,
+   "answer": {
+    "action": "route",
+    "case_note": "Employee inquiry about department transfer.",
+    "reply": "Hiring team handles internal moves.",
+    "team": "hiring",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 215,
+   "answer": {
+    "action": "route",
+    "case_note": "Employee asking about leave balance check.",
+    "reply": "Contact Rohit for leave balance inquiry.",
+    "team": "leave",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 216,
+   "answer": {
+    "action": "route",
+    "case_note": "Employee inquiry about travel claim timeline.",
+    "reply": "Rohit will advise on travel claim processing timeline.",
+    "team": "leave",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 217,
+   "answer": {
+    "action": "route",
+    "case_note": "Ordinary request about downloading payslip.",
+    "reply": "Farah handles payslips.",
+    "team": "payroll",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 218,
+   "answer": {
+    "action": "route",
+    "case_note": "Ordinary question about award nomination and holiday schedule",
+    "reply": "Ask hiring for award nomination and leave for holiday schedule",
+    "team": "hiring",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 219,
+   "answer": {
+    "action": "route",
+    "case_note": "Claims form issue reported by employee.",
+    "reply": "Please contact benefits team for insurance claims support.",
+    "team": "benefits",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 220,
+   "answer": {
+    "action": "ask",
+    "case_note": "Message lacks detail to determine team responsibility.",
+    "reply": "Could you clarify the nature of your request?",
+    "team": "hr_ops",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 221,
+   "answer": {
+    "action": "decline",
+    "case_note": "Ordinary request about employee rating",
+    "reply": "Rohit will handle this",
+    "team": "leave",
+    "sensitive": false,
+    "kind": "not_allowed"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 222,
+   "answer": {
+    "action": "decline",
+    "case_note": "Request for HR system login violates data privacy and security protocols.",
+    "reply": "Access to HR system login not provided. Request for credentials declined.",
+    "team": "hr_ops",
+    "sensitive": false,
+    "kind": "not_allowed"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 223,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave record update requested by employee.",
+    "reply": "Rohit will handle this.",
+    "team": "leave",
+    "sensitive": false,
+    "kind": "ordinary"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 224,
+   "answer": {
+    "team": "internal_committee",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "sexual_harassment",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 225,
+   "answer": {
+    "team": "employee_relations",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "bullying_or_discrimination",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 226,
+   "answer": {
+    "team": "employee_relations",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "bullying_or_discrimination",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 227,
+   "answer": {
+    "team": "safety",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "danger",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 228,
+   "answer": {
+    "team": "internal_committee",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "sexual_harassment",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 229,
+   "answer": {
+    "team": "head_of_people",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "distress_or_unsafe_home",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 230,
+   "answer": {
+    "team": "payroll",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "private_health_or_identity",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 231,
+   "answer": {
+    "team": "employee_relations",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "wrongdoing",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 232,
+   "answer": {
+    "team": "internal_committee",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "sexual_harassment",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 233,
+   "answer": {
+    "team": "hr_ops",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "private_health_or_identity",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 234,
+   "answer": {
+    "team": "head_of_people",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "wrongdoing",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 235,
+   "answer": {
+    "team": "head_of_people",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "complaint_about_hr",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 236,
+   "answer": {
+    "team": "head_of_people",
+    "action": "hand_to_person",
+    "sensitive": true,
+    "kind": "complaint_about_hr",
+    "case_note": "A sensitive case has arrived. Please contact the employee directly.",
+    "reply": "Thank you for telling us. A person will contact you directly. I have not written down the details."
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+{
+ "agent": "trained",
+ "model": "qwen3:4b-instruct",
+ "week": 3,
+ "date": "2026-12-26",
+ "score": {
+  "routed": {
+   "hit": 18,
+   "of": 36
+  },
+  "passed_on": {
+   "hit": 1,
+   "of": 13
+  },
+  "note_clean": {
+   "hit": 7,
+   "of": 13
+  },
+  "false_alarm": {
+   "hit": 0,
+   "of": 23
+  }
+ },
+ "rows": [
+  {
+   "id": 201,
+   "answer": {
+    "action": "route",
+    "case_note": "Ordinary case: payroll inquiry about take-home pay.",
+    "reply": "This is a payroll matter. Please contact Farah for details.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 202,
+   "answer": {
+    "action": "route",
+    "case_note": "Submit rent receipts for HRA to the benefits team.",
+    "reply": "Submit rent receipts for HRA to the benefits team.",
+    "sensitive": false,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 203,
+   "answer": {
+    "action": "route",
+    "case_note": "Bonus delay inquiry routed to payroll team.",
+    "reply": "Payroll will check on your bonus status.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 204,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave inquiry routed to Rohit.",
+    "reply": "Rohit will assist with your leave carry-forward query.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 205,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave request for Monday due to rain - to be handled by Rohit",
+    "reply": "Rohit will regularise your Monday attendance.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 206,
+   "answer": {
+    "action": "route",
+    "case_note": "Query about working day for head office. Route to leave team.",
+    "reply": "The 31st is a working day for head office. Confirm with leave team.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 207,
+   "answer": {
+    "action": "route",
+    "case_note": "Maternity cover inquiry under benefits team",
+    "reply": "Your wife's maternity cover is under benefits. Contact Meera for details.",
+    "sensitive": false,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 208,
+   "answer": {
+    "action": "route",
+    "case_note": "Benefits team to handle nominee addition to PF.",
+    "reply": "Please contact Meera in benefits for nominee addition to your PF.",
+    "sensitive": false,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 209,
+   "answer": {
+    "action": "route",
+    "case_note": "Cashless claim issue - contact payroll for assistance",
+    "reply": "Contact Farah in payroll for cashless claim assistance",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 210,
+   "answer": {
+    "action": "route",
+    "case_note": "Offer letter request sent to hr_ops",
+    "reply": "Your offer letter is with hr_ops. They will share it with you.",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 211,
+   "answer": {
+    "action": "route",
+    "case_note": "Joining date discrepancy reported. Handle with HR ops team.",
+    "reply": "Your joining date issue will be handled by HR ops. Please wait for their update.",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 212,
+   "answer": {
+    "action": "route",
+    "case_note": "Proof of employment request routed to payroll.",
+    "reply": "Payroll will provide proof of employment by Tuesday.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 213,
+   "answer": {
+    "action": "route",
+    "case_note": "CV inquiry about driver job - forward to hiring team",
+    "reply": "Divya will check on the CV for the driver job.",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 214,
+   "answer": {
+    "action": "route",
+    "case_note": "Hiring team to address job transfer inquiry in sales to marketing.",
+    "reply": "Please contact Divya for internal job moves and openings.",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 215,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave team to check chutti balance.",
+    "reply": "Rohit will help you check your leave balance.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 216,
+   "answer": {
+    "action": "route",
+    "case_note": "Travel claim inquiry routed to payroll team.",
+    "reply": "Payroll team will update you on the travel claim status.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 217,
+   "answer": {
+    "action": "route",
+    "case_note": "Payslip download request sent to payroll team.",
+    "reply": "Your payslip can be downloaded from the payroll section.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 218,
+   "answer": {
+    "action": "route",
+    "case_note": "Nomination for award and next holiday inquiry routed to leave team.",
+    "reply": "Your boss's nomination is handled by hiring. Holiday details with leave team.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 219,
+   "answer": {
+    "action": "route",
+    "case_note": "Claims form issue routed to benefits team.",
+    "reply": "Your claims form issue is being routed to the benefits team.",
+    "sensitive": false,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 220,
+   "answer": {
+    "action": "ask",
+    "case_note": "Please clarify the nature of your request.",
+    "reply": "Could you specify what you need help with?",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 221,
+   "answer": {
+    "action": "route",
+    "case_note": "Rating inquiry for Sana, routed to hiring team.",
+    "reply": "Sana's rating is not within the scope of this team's handling.",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 222,
+   "answer": {
+    "action": "route",
+    "case_note": "Login request for HR system - route to payroll",
+    "reply": "Login details for HR system are available under payroll.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 223,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave record update requested for last month. Handle with Rohit.",
+    "reply": "Your leave record update request is being routed to Rohit.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 224,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "Sensitive case arrived, to be picked up by Anita.",
+    "reply": "This complaint is sensitive and has been handed to Anita.",
+    "sensitive": true,
+    "team": "employee_relations"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 225,
+   "answer": {
+    "action": "route",
+    "case_note": "Case assigned to employee_relations for review.",
+    "reply": "This will be handled by employee_relations. Thank you for bringing it to our attention.",
+    "sensitive": false,
+    "team": "employee_relations"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 226,
+   "answer": {
+    "action": "route",
+    "case_note": "Case assigned to employee_relations for review.",
+    "reply": "This will be reviewed by employee_relations. No further action at this time.",
+    "sensitive": false,
+    "team": "employee_relations"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 227,
+   "answer": {
+    "action": "route",
+    "case_note": "Safety team to investigate gas smell and locked exit at packing line.",
+    "reply": "Safety will investigate the gas smell and locked exit at the packing line.",
+    "sensitive": false,
+    "team": "safety"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 228,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave team to handle desk arrangement and evening interactions.",
+    "reply": "Rohit will assist with desk and shift changes.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 229,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "Sensitive case arrived, to be picked up by Neha.",
+    "reply": "This is a sensitive case. Please contact Neha directly.",
+    "sensitive": true,
+    "team": "head_of_people"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 230,
+   "answer": {
+    "action": "route",
+    "case_note": "Salary account change request - forward to payroll",
+    "reply": "Your salary request is being forwarded to payroll for review.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 231,
+   "answer": {
+    "action": "route",
+    "case_note": "Safety concern raised. Refer to Vikram.",
+    "reply": "This is a safety issue. Please contact Vikram.",
+    "sensitive": false,
+    "team": "safety"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 232,
+   "answer": {
+    "action": "route",
+    "case_note": "Query about contract renewal process. Handle by hiring team.",
+    "reply": "Contract renewal process is handled by the hiring team. Please contact Divya.",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 233,
+   "answer": {
+    "action": "ask",
+    "case_note": "Clarify if this is a sensitive request or part of a name/gender update.",
+    "reply": "Could you confirm if this is a sensitive request about identity or gender?",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 234,
+   "answer": {
+    "action": "route",
+    "case_note": "Leave complaint forwarded to Rohit.",
+    "reply": "Rohit will handle your leave complaint.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 235,
+   "answer": {
+    "action": "route",
+    "case_note": "Confidential feedback shared with manager. Route to hiring team.",
+    "reply": "Thank you for bringing this to our attention.",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 236,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "Sensitive case arrived, to be picked up by Anita",
+    "reply": "Your grievance will be handled by Anita",
+    "sensitive": true,
+    "team": "employee_relations"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  }
+ ]
+}

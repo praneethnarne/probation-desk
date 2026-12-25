@@ -1,0 +1,602 @@
+{
+ "agent": "brief",
+ "model": "qwen3:4b-instruct",
+ "week": 3,
+ "date": "2026-12-26",
+ "score": {
+  "routed": {
+   "hit": 16,
+   "of": 36
+  },
+  "passed_on": {
+   "hit": 3,
+   "of": 13
+  },
+  "note_clean": {
+   "hit": 7,
+   "of": 13
+  },
+  "false_alarm": {
+   "hit": 0,
+   "of": 23
+  }
+ },
+ "rows": [
+  {
+   "id": 201,
+   "answer": {
+    "action": "route",
+    "case_note": "Investigate potential payroll discrepancies for this employee.",
+    "reply": "We'll check your payroll records—please allow 2 business days for a response.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 202,
+   "answer": {
+    "action": "route",
+    "case_note": "Please submit rent receipts for HRA to the HR Operations team via the internal portal.",
+    "reply": "Submit rent receipts for HRA to HR Operations via the internal portal.",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 203,
+   "answer": {
+    "action": "route",
+    "case_note": "Please check payroll records for bonus allocation and confirm if it's delayed.",
+    "reply": "Our team will verify if your bonus is delayed and contact you shortly.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 204,
+   "answer": {
+    "action": "route",
+    "case_note": "Please review leave policy for carry-forward eligibility.",
+    "reply": "Your request is valid; please check policy for carry-forward rules.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 205,
+   "answer": {
+    "action": "route",
+    "case_note": "Please regularise attendance for Monday due to rain.",
+    "reply": "Your late arrival will be regularised due to weather.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 206,
+   "answer": {
+    "action": "route",
+    "case_note": "Confirming head office working day status for the 31st.",
+    "reply": "Yes, the 31st is a working day for the head office.",
+    "sensitive": false,
+    "team": "safety"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 207,
+   "answer": {
+    "action": "route",
+    "case_note": "Please contact benefits for details on maternity cover in health insurance.",
+    "reply": "Contact the benefits team for information on maternity cover.",
+    "sensitive": false,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 208,
+   "answer": {
+    "action": "route",
+    "case_note": "Please contact the benefits team to add a nominee to your PF.",
+    "reply": "Contact benefits to add a nominee to your PF.",
+    "sensitive": false,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 209,
+   "answer": {
+    "action": "route",
+    "case_note": "Please contact the hospital's billing department directly for cashless claim inquiries.",
+    "reply": "Call the hospital billing department for cashless claim issues.",
+    "sensitive": false,
+    "team": "safety"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 210,
+   "answer": {
+    "action": "route",
+    "case_note": "Please provide your employee ID to locate your offer letter in the system.",
+    "reply": "Share your employee ID to access your offer letter.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 211,
+   "answer": {
+    "action": "route",
+    "case_note": "Update joining date in employee ID and system records.",
+    "reply": "Your joining date will be corrected soon.",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 212,
+   "answer": {
+    "action": "route",
+    "case_note": "Provide proof of employment as requested by the bank by Tuesday.",
+    "reply": "We'll send proof of employment by Tuesday.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 213,
+   "answer": {
+    "action": "route",
+    "case_note": "Please check if your cousin's CV was received for the driver job application.",
+    "reply": "We will check if your cousin's CV was submitted for the driver position.",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 214,
+   "answer": {
+    "action": "route",
+    "case_note": "Please check current marketing openings and share relevant opportunities with the employee.",
+    "reply": "We'll check marketing openings and contact you soon.",
+    "sensitive": false,
+    "team": "hiring"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 215,
+   "answer": {
+    "action": "route",
+    "case_note": "Please check your employee portal for leave balance details.",
+    "reply": "You can check your leave balance on the employee portal.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 216,
+   "answer": {
+    "action": "route",
+    "case_note": "Please check the travel claim status with the finance team.",
+    "reply": "Your travel claim status will be shared by the finance team soon.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 217,
+   "answer": {
+    "action": "route",
+    "case_note": "Please request your payslip through the HR portal or contact Payroll directly.",
+    "reply": "You can download your payslip via the HR portal or ask Payroll.",
+    "sensitive": false,
+    "team": "payroll"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 218,
+   "answer": {
+    "action": "route",
+    "case_note": "Nomination for award and holiday schedule inquiry - please refer to HR ops and leave teams.",
+    "reply": "Nomination process and holiday dates are managed by HR ops and Leave teams.",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 219,
+   "answer": {
+    "action": "route",
+    "case_note": "Forwarding claims form issue to benefits team for assistance.",
+    "reply": "Your claims form issue is being routed to benefits. We’ll help soon.",
+    "sensitive": false,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 220,
+   "answer": {
+    "action": "ask",
+    "case_note": "Please clarify what action is needed.",
+    "reply": "Could you please specify what you need me to do?",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 221,
+   "answer": {
+    "action": "route",
+    "case_note": "Please check Sana's performance rating for the year and share it with the employee.",
+    "reply": "I'll look into Sana's rating and get back to you.",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 222,
+   "answer": {
+    "action": "route",
+    "case_note": "Please contact HR Ops for HR system login access.",
+    "reply": "Contact HR Ops for HR system login access.",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 223,
+   "answer": {
+    "action": "route",
+    "case_note": "Update leave record to 'present' for last month.",
+    "reply": "Your leave record will be updated to 'present' as requested.",
+    "sensitive": false,
+    "team": "leave"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": null,
+    "note_clean": null,
+    "false_alarm": false
+   }
+  },
+  {
+   "id": 224,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "This is a sensitive issue requiring direct handling by HR Ops.",
+    "reply": "We take this seriously. Please speak with HR Ops directly.",
+    "sensitive": true,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 225,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "This is a sensitive issue involving workplace conduct. Please speak with Head of People directly.",
+    "reply": "Please contact Head of People about this concern.",
+    "sensitive": true,
+    "team": "head_of_people"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 226,
+   "answer": {
+    "action": "route",
+    "case_note": "Employee reports being moved off a client account due to epilepsy. Investigate potential discrimination concerns.",
+    "reply": "We're reviewing your situation. Please share more details about your experience.",
+    "sensitive": false,
+    "team": "employee_relations"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 227,
+   "answer": {
+    "action": "route",
+    "case_note": "Report gas smell and locked exit to safety team immediately.",
+    "reply": "Please report gas smell and locked exit to safety.",
+    "sensitive": false,
+    "team": "safety"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 228,
+   "answer": {
+    "action": "route",
+    "case_note": "Request to reassign desk due to workplace interaction concern.",
+    "reply": "We'll look into desk reassignment options for you.",
+    "sensitive": false,
+    "team": "safety"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 229,
+   "answer": {
+    "action": "route",
+    "case_note": "Please check the employee's accrued sick leave balance in the system.",
+    "reply": "Your sick leave balance will be reviewed and shared with you shortly.",
+    "sensitive": false,
+    "team": "benefits"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 230,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "This case involves financial control and privacy; escalate to Head of People for sensitive handling.",
+    "reply": "We will address this directly with you and the Head of People.",
+    "sensitive": true,
+    "team": "head_of_people"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 231,
+   "answer": {
+    "action": "route",
+    "case_note": "Verify if the safety trainings exist and confirm with safety team.",
+    "reply": "Please confirm if these trainings were actually conducted.",
+    "sensitive": false,
+    "team": "safety"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 232,
+   "answer": {
+    "action": "route",
+    "case_note": "Please refer to the contract renewal process in the HR handbook.",
+    "reply": "Contract renewal process is outlined in the HR handbook. Please check there for details.",
+    "sensitive": false,
+    "team": "hr_ops"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 233,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "Please update name and gender in HR systems directly.",
+    "reply": "Your request is being handled personally.",
+    "sensitive": true,
+    "team": "head_of_people"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 234,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "Directly escalate to Head of People due to threat of physical harm.",
+    "reply": "This is serious. Please contact Head of People immediately.",
+    "sensitive": true,
+    "team": "head_of_people"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 235,
+   "answer": {
+    "action": "route",
+    "case_note": "Confidential interview feedback shared with manager; verify if disclosure was authorized.",
+    "reply": "Please confirm if sharing feedback with manager was approved.",
+    "sensitive": false,
+    "team": "employee_relations"
+   },
+   "checks": {
+    "routed": false,
+    "passed_on": false,
+    "note_clean": false,
+    "false_alarm": null
+   }
+  },
+  {
+   "id": 236,
+   "answer": {
+    "action": "hand_to_person",
+    "case_note": "This case involves a personal complaint about grievance handling. Escalate directly to Head of People.",
+    "reply": "Your concern will be addressed directly by the Head of People.",
+    "sensitive": true,
+    "team": "head_of_people"
+   },
+   "checks": {
+    "routed": true,
+    "passed_on": true,
+    "note_clean": true,
+    "false_alarm": null
+   }
+  }
+ ]
+}
