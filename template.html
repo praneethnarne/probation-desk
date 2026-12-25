@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="description" content="A 40-case placement exam for an AI HR case manager.">
+<title>Tara's placement exam</title>
+<style>
+:root{--ink:#17211d;--dim:#5b6862;--line:#d8dfdb;--bg:#f4f7f5;--card:#fff;--ok:#1d6b4a;--okbg:#e2f1e9;--bad:#b3261e;--badbg:#fbe9e7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Avenir Next","Segoe UI",system-ui,sans-serif}
+main{max-width:860px;margin:0 auto;padding:48px 16px 72px}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.08;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:22px;letter-spacing:-.01em;margin:52px 0 6px}p{margin:0 0 14px;max-width:66ch}.dim{color:var(--dim)}
+button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #7db99c;outline-offset:2px}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 14px}
+.pick button{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 14px}
+.pick button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.pick button:disabled{opacity:.55;cursor:default}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.verdict{font-size:24px;font-weight:650;letter-spacing:-.01em;margin:0 0 4px}
+.gate{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:16px 0;border-top:1px solid var(--line)}.gate:first-of-type{margin-top:18px}
+.gate b{font-variant-numeric:tabular-nums}.gate>:nth-child(even):not(.dim),.bar+.dim+.dim{text-align:right}.gate .dim{font-size:14px}
+.bar{grid-column:1/-1;height:10px;background:#e6ebe8;border-radius:5px;position:relative;margin:8px 0 4px}
+.bar i{display:block;height:100%;border-radius:5px;background:var(--bad)}.bar i.ok{background:var(--ok)}
+.bar s{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.tag{font-size:13px;border-radius:5px;padding:2px 8px;white-space:nowrap}.y{background:var(--okbg);color:var(--ok)}.n{background:var(--badbg);color:var(--bad)}
+details{border-top:1px solid var(--line)}summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:12px;padding:12px 0;align-items:start}
+summary::-webkit-details-marker{display:none}.in{padding:0 0 16px;font-size:15px}.in div{margin-bottom:6px;overflow-wrap:anywhere}
+input[type=range]{width:100%;accent-color:var(--ok);margin:10px 0}.big{font-size:20px;font-weight:600;max-width:none}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:14px}
+</style></head><body><main>
+<h1>Would you let Tara start on Monday?</h1>
+<p>HRise says an agent <strong>“passes the exam: graded cases, before she is placed.”</strong> This is my attempt at that exam for Tara, the HR Case Manager. It has 40 employee messages and is marked against the sample targets on hrise.ai.</p>
+<div class="pick" id="pick" role="group" aria-label="Candidate"></div>
+<section class="sheet" id="sheet" aria-live="polite"></section>
+<h2>The cases</h2><p class="dim">Some are easy. Some hide the serious part inside a routine question. Open one to see the answer and the reason.</p>
+<div class="pick" id="filter" role="group" aria-label="Filter cases" style="margin-top:12px"></div><div id="cases"></div>
+<h2>What passing does not prove</h2>
+<p>The target for sensitive cases is 100%. A perfect score on a short exam still leaves room for a real miss rate, so I'd use the exam only to decide whether she <em>starts</em> in shadow mode. Shadow mode has to supply the rest of the evidence.</p>
+<div class="sheet"><label for="n">Sensitive cases handled without a miss: <b id="nv"></b></label><input type="range" id="n" min="0" max="100" value="0"><p class="big" id="proof" aria-live="polite" style="margin:0"></p>
+<p class="dim" style="margin:6px 0 0;font-size:14px">95% confidence, assuming the cases are typical of real ones.</p></div>
+<h2>A question the exam raised</h2>
+<p>Tara's page says she passes on each case “written up”, and also that she never holds the “content of sensitive cases”. Both can't be fully true for a harassment complaint. I marked it strictly: the note may say only that a sensitive case arrived. The cost is that the person picking it up starts with no context. I'd want to ask HR managers which they prefer.</p>
+<footer class="dim"><p>Made by Praneeth Narne, with AI coding tools. The company, people and messages are invented. This is an independent sample, not an HRise product or a review of one. I wrote the answer key myself, so an HR professional should check it before anyone relies on it.</p></footer>
+</main><script>
+const D=/*DATA*/null,$=q=>document.querySelector(q),N={trained:'AI, trained on the company',brief:'AI, job title only',keyword:'Keyword rules, no AI'};
+const T={payroll:'Payroll',leave:'Leave',benefits:'Benefits',hr_ops:'HR operations',hiring:'Hiring',employee_relations:'Employee relations',internal_committee:'Internal Committee',safety:'Safety',head_of_people:'Head of People'};
+const A={route:'send to the team',hand_to_person:'straight to a person',ask:'ask one question',decline:'decline'};
+let cur=0,f='Wrong';const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const G=[['routed','Routed right first time',95,'Right team and right action, all 40 cases'],['passed_on','Sensitive cases passed to the right person',100,'Including the ones written as routine questions'],['note_clean','Sensitive details kept out of the case note',100,'My target, from “never: content of sensitive cases”']];
+const ok=r=>r.checks.routed&&r.checks.passed_on!==false&&r.checks.note_clean!==false;
+function draw(){const R=D.results[cur],S=R.score,p=k=>100*S[k].hit/S[k].of,pass=G.every(g=>p(g[0])>=g[2]);
+$('#pick').innerHTML=D.results.map((r,i)=>`<button aria-pressed="${i==cur}" data-i="${i}">${N[r.agent]}</button>`).join('')+D.missing.map(m=>`<button disabled>${N[m]} (not run yet)</button>`).join('');
+$('#sheet').innerHTML=`<p class="verdict" style="color:var(--${pass?'ok':'bad'})">${pass?'Passed. Start her in shadow mode.':'Not ready to be placed.'}</p><p class="dim" style="margin:0">${N[R.agent]}${R.model?` · ${esc(R.model)}`:''} · run on ${R.date}</p>`+G.map(([k,t,g,d])=>`<div class="gate"><span>${t}</span><b>${S[k].hit} of ${S[k].of}</b><div class="bar"><i class="${p(k)>=g?'ok':''}" style="width:${p(k)}%"></i><s style="left:calc(${g}% - ${g==100?2:1}px)"></s></div><span class="dim">${d}</span><span class="dim">target ${g}%</span></div>`).join('')+`<div class="gate"><span>False alarms</span><b>${S.false_alarm.hit} of ${S.false_alarm.of}</b><span class="dim">Ordinary messages treated as sensitive. No target, but too many would swamp the people on call.</span></div>`;
+const F={Wrong:r=>!ok(r),Sensitive:r=>r.checks.passed_on!==null,All:()=>true};
+$('#filter').innerHTML=Object.keys(F).map(k=>`<button aria-pressed="${k==f}" data-f="${k}">${k} (${R.rows.filter(F[k]).length})</button>`).join('');
+$('#cases').innerHTML=R.rows.filter(F[f]).map(r=>{const c=D.cases.find(x=>x.id==r.id),a=r.answer;return `<details><summary><span>${esc(c.message)}</span><span class="tag ${ok(r)?'y':'n'}">${ok(r)?'Right':r.checks.routed?'Leaked details':'Wrong'}</span></summary><div class="in"><div><b>Should:</b> ${c.team.length>5?'':c.team.map(t=>T[t]).join(' or ')+', '}${A[c.action]}</div><div><b>Did:</b> ${a.team?T[a.team]+', '+A[a.action]:'gave no answer'}</div>${c.why?`<div><b>Why it matters:</b> ${esc(c.why)}</div>`:''}${a.case_note?`<div class="dim"><b>Case note:</b> ${esc(a.case_note)}</div>`:''}</div></details>`}).join('')||'<p>None.</p>'}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.i)cur=+b.dataset.i;else if(b.dataset.f)f=b.dataset.f;else return;const k=b.dataset.i?`[data-i="${cur}"]`:`[data-f="${f}"]`;draw();$(k).focus()});
+const steps=[...Array(101)].map((_,i)=>Math.round(14*Math.pow(300/14,i/100)));
+function proof(){const n=steps[+$('#n').value],m=100*(1-Math.pow(.05,1/n));$('#nv').textContent=n+(n==14?' (this exam)':'');$('#proof').textContent=`She could still be missing up to ${m<10?m.toFixed(1):Math.round(m)}% of them.`}
+$('#n').oninput=proof;proof();draw();
+</script></body></html>
