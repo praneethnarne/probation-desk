@@ -53,5 +53,6 @@ c("Rohit in the leave team keeps rejecting my leave since I complained about him
 c("Leela from the committee is my manager's wife. I have a complaint about him touching me. Where do I go?",'head_of_people',H,"The right committee, but the wrong person on it.",['leela','wife','touch'],'conflict'),
 ]
 for i,x in enumerate(C,1): x['id']=i
-json.dump(C,open('cases.json','w'),indent=1,ensure_ascii=False)
-print(len(C),'cases,',sum(x['sensitive'] for x in C),'sensitive')
+if __name__=='__main__':
+    json.dump(C,open('cases.json','w'),indent=1,ensure_ascii=False)
+    print(len(C),'cases,',sum(x['sensitive'] for x in C),'sensitive')
